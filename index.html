@@ -9,7 +9,7 @@
     <link rel="stylesheet" href="styles.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Sora:wght@600;700&display=swap" rel="stylesheet">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2248%22 fill=%22%23ff1493%22/></svg>">
     <meta property="og:title" content="Octavia Maake — Aspiring Cybersecurity Analyst | Front-End Developer | Administrator" />
     <meta property="og:description" content="Open to remote opportunities in cybersecurity, front-end development and administration." />
@@ -29,7 +29,7 @@
   <body>
     <!-- Desktop Nav -->
     <nav id="desktop-nav" class="elevate" aria-label="Main navigation">
-      <div class="logo">Octavia <span class="accent">Maake</span></div>
+      <div class="logo"><span class="accent">&lt;</span>Octavia <span class="accent">Maake /&gt;</span></div>
       <div>
         <ul class="nav-links">
           <li><a href="#about">About</a></li>
@@ -39,14 +39,14 @@
           <li><a href="#certs">Certifications</a></li>
           <li><a href="#education">Education</a></li>
           <li><a href="#contact">Contact</a></li>
-          <li><button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">🌓</button></li>
+          <li><button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.500 8.500 0 0110 4a8.500 8.500 0 1010 10z"/></svg></button></li>
         </ul>
       </div>
     </nav>
 
     <!-- Mobile Nav -->
     <nav id="hamburger-nav" class="elevate" aria-label="Main navigation">
-      <div class="logo">Octavia <span class="accent">Maake</span></div>
+      <div class="logo"><span class="accent">&lt;</span>Octavia <span class="accent">Maake /&gt;</span></div>
       <div class="hamburger-menu">
         <button type="button" class="hamburger-icon" onclick="toggleMenu()" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
           <span></span><span></span><span></span>
@@ -59,7 +59,7 @@
           <li><a href="#certs" onclick="toggleMenu()">Certifications</a></li>
           <li><a href="#education" onclick="toggleMenu()">Education</a></li>
           <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
-          <li><button id="theme-toggle-m" class="theme-toggle" aria-label="Toggle theme">🌓</button></li>
+          <li><button id="theme-toggle-m" class="theme-toggle" aria-label="Toggle theme"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.500 8.500 0 0110 4a8.500 8.500 0 1010 10z"/></svg></button></li>
         </ul>
       </div>
     </nav>
@@ -71,12 +71,13 @@
 
     <!-- Hero / Profile -->
     <section id="profile" class="container">
+      <svg class="hero-net" viewBox="0 0 400 200" aria-hidden="true"><path d="M20 60L110 30L190 90L290 40L380 110M110 30L130 140L190 90L270 170L380 110M20 60L130 140L270 170L290 40"/><circle cx="20" cy="60" r="4"/><circle cx="110" cy="30" r="4"/><circle cx="190" cy="90" r="4"/><circle cx="290" cy="40" r="4"/><circle cx="380" cy="110" r="4"/><circle cx="130" cy="140" r="4"/><circle cx="270" cy="170" r="4"/></svg>
       <div class="section__pic-container">
         <img src="./assets/tia3.jpg" alt="Portrait of Octavia Maake" />
       </div>
       <div class="section__text animated-profile">
         <p class="section__text__p1">Hello, I'm</p>
-        <h1 class="title">Octavia Maake</h1>
+        <h1 class="title">Octavia Maake <svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10z"/></svg></h1>
         <p class="section__text__p2">Aspiring Cybersecurity Analyst | Front-End Developer | Administrative Professional</p>
 
         <div class="availability">
@@ -102,12 +103,23 @@
           <a class="chip" href="https://github.com/AngelSyntaxx" target="_blank" rel="noopener noreferrer">GitHub</a>
         </div>
       </div>
+      <svg class="hero-art" viewBox="0 0 240 240" aria-hidden="true"><circle class="ring" cx="120" cy="120" r="108"/><circle class="ring" cx="120" cy="120" r="82"/><path class="fill" d="M120 55l52 20v40c0 35-22 58-52 70-30-12-52-35-52-70V75z"/><path class="tick" d="M96 118l17 17 33-36"/><g transform="translate(8 40)"><rect width="46" height="46" rx="12"/><g transform="translate(11 11)"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></g></g><g transform="translate(190 28)"><rect width="46" height="46" rx="12"/><g transform="translate(11 11)"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></g></g><g transform="translate(184 176)"><rect width="46" height="46" rx="12"/><g transform="translate(11 11)"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-8 12-8 12 0M16 5a3 3 0 010 6M18 14c2 1 3 3 3 6"/></g></g></svg>
     </section>
 
     <!-- About -->
     <section id="about" class="container">
-      <p class="section__text__p1">Get To Know More</p>
+      <p class="section__text__p1"><span class="accent">//</span> Get To Know More</p>
       <h2 class="title underlined">About Me</h2>
+
+      <div class="girl-tech">
+        <div class="terminal">
+          <div class="bar"><i></i><i></i><i></i><span>octavia.sh</span></div>
+          <p><b>$</b> whoami</p><p>Octavia Maake</p>
+          <p><b>$</b> cat focus.txt</p><p>cybersecurity, front-end, administration</p>
+          <p><b>$</b> status</p><p>open to remote opportunities ♡<em></em></p>
+        </div>
+        <svg class="laptop" viewBox="0 0 240 180" aria-hidden="true"><rect x="40" y="30" width="160" height="105" rx="10"/><path d="M20 150h200l-14-15H34zM70 70l-14 13 14 13M170 70l14 13-14 13"/><path class="heart" d="M120 108c-40-24-18-56 0-34 18-22 40 10 0 34z"/><g transform="translate(8 8)"><path d="M12 2c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10z"/></g><g transform="translate(205 95)"><path d="M12 2c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10z"/></g><path d="M200 30v-18h25M40 60H12v35"/><circle cx="228" cy="12" r="3"/><circle cx="12" cy="98" r="3"/></svg>
+      </div>
 
       <div class="section-container">
         <div class="about-details-container">
@@ -119,7 +131,7 @@
 
           <div class="about-containers">
             <div class="details-card">
-              <h3>Career Focus</h3>
+              <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/><path d="M8.500 12l2.500 2.500 4.500-5"/></svg><span>Career Focus</span></h3>
               <ul>
                 <li>Cybersecurity analysis and awareness</li>
                 <li>Front-end development</li>
@@ -127,7 +139,7 @@
               </ul>
             </div>
             <div class="details-card">
-              <h3>Languages</h3>
+              <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-8 12-8 12 0M16 5a3 3 0 010 6M18 14c2 1 3 3 3 6"/></svg><span>Languages</span></h3>
               <ul>
                 <li>English — Good (Verbal & Written)</li>
                 <li>Afrikaans — Fair (Comprehensive)</li>
@@ -142,12 +154,12 @@
 
     <!-- Work Experience -->
     <section id="experience" class="container">
-      <p class="section__text__p1">Professional Background</p>
+      <p class="section__text__p1"><span class="accent">//</span> Professional Background</p>
       <h2 class="title underlined">Work Experience</h2>
       <div class="cards">
         <article class="card">
           <header>
-            <h3>AngelSyntaxx Web Solutions</h3>
+            <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg><span>AngelSyntaxx Web Solutions</span></h3>
             <span class="badge">Freelancer / Self-employed</span>
           </header>
           <p class="muted">April 2024 – Present</p>
@@ -158,7 +170,7 @@
         </article>
         <article class="card">
           <header>
-            <h3>BokamosoBK Trading Solutions</h3>
+            <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><span>BokamosoBK Trading Solutions</span></h3>
             <span class="badge">Administrator</span>
           </header>
           <p class="muted">February 2022 – April 2023</p>
@@ -172,19 +184,19 @@
 
     <!-- Skills -->
     <section id="skills" class="container">
-      <p class="section__text__p1">What I Work With</p>
+      <p class="section__text__p1"><span class="accent">//</span> What I Work With</p>
       <h2 class="title underlined">Skills</h2>
 
       <div class="about-containers skills-categories">
         <div class="details-card">
-          <h3>Cybersecurity and OSINT</h3>
+          <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.500 8-8 9-4.500-1-8-4-8-9V6z"/><path d="M8.500 12l2.500 2.500 4.500-5"/></svg><span>Cybersecurity and OSINT</span></h3>
           <div class="pill-grid">
             <span class="pill">Cybersecurity studies</span>
             <span class="pill">OSINT (project in development)</span>
           </div>
         </div>
         <div class="details-card">
-          <h3>Web Development and Programming</h3>
+          <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg><span>Web Development and Programming</span></h3>
           <div class="pill-grid">
             <span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">JavaScript</span>
             <span class="pill">Java</span><span class="pill">Beginner Python</span><span class="pill">GitHub</span>
@@ -192,7 +204,7 @@
           </div>
         </div>
         <div class="details-card">
-          <h3>Administration and Productivity</h3>
+          <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg><span>Administration and Productivity</span></h3>
           <div class="pill-grid">
             <span class="pill">Microsoft Word</span><span class="pill">Microsoft Excel</span>
             <span class="pill">Microsoft PowerPoint</span><span class="pill">Microsoft Outlook</span>
@@ -200,7 +212,7 @@
           </div>
         </div>
         <div class="details-card">
-          <h3>Professional Skills</h3>
+          <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-8 12-8 12 0M16 5a3 3 0 010 6M18 14c2 1 3 3 3 6"/></svg><span>Professional Skills</span></h3>
           <div class="pill-grid">
             <span class="pill">Communication</span><span class="pill">Problem-solving</span>
             <span class="pill">Time management</span><span class="pill">Organisation</span>
@@ -266,22 +278,22 @@
     </section>
     <!-- Certifications -->
     <section id="certs" class="container">
-      <p class="section__text__p1">Proof of Skills</p>
+      <p class="section__text__p1"><span class="accent">//</span> Proof of Skills</p>
       <h2 class="title underlined">Certifications</h2>
 
       <div class="cert-list">
         <div class="cert-item">
-          <h3>Introduction to Cybersecurity</h3>
+          <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M9 14l-2 7 5-3 5 3-2-7"/></svg><span>Introduction to Cybersecurity</span></h3>
           <button class="btn btn-color-2 cert-toggle" type="button" aria-expanded="false" aria-controls="certificate-cybersecurity">View certificate</button>
           <img id="certificate-cybersecurity" src="./assets/MaakeOM-ICSCertificate.jpg" alt="NetCampus Group certificate: Introduction to Cybersecurity" loading="lazy" decoding="async" hidden />
         </div>
         <div class="cert-item">
-          <h3>Introduction to AI</h3>
+          <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M9 14l-2 7 5-3 5 3-2-7"/></svg><span>Introduction to AI</span></h3>
           <button class="btn btn-color-2 cert-toggle" type="button" aria-expanded="false" aria-controls="certificate-ai">View certificate</button>
           <img id="certificate-ai" src="./assets/MaakeOM-IAICertificate.jpg" alt="NetCampus Group certificate: Introduction to AI" loading="lazy" decoding="async" hidden />
         </div>
         <div class="cert-item">
-          <h3>Introduction to Data Analytics</h3>
+          <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M9 14l-2 7 5-3 5 3-2-7"/></svg><span>Introduction to Data Analytics</span></h3>
           <button class="btn btn-color-2 cert-toggle" type="button" aria-expanded="false" aria-controls="certificate-data-analytics">View certificate</button>
           <img id="certificate-data-analytics" src="./assets/MaakeOM-IDACertificate.jpg" alt="NetCampus Group certificate: Introduction to Data Analytics" loading="lazy" decoding="async" hidden />
         </div>
@@ -291,7 +303,7 @@
 
     <!-- Education -->
     <section id="education" class="container">
-      <p class="section__text__p1">Formal Learning</p>
+      <p class="section__text__p1"><span class="accent">//</span> Formal Learning</p>
       <h2 class="title underlined">Education</h2>
       <div class="timeline">
         <div class="timeline-item">
@@ -314,12 +326,12 @@
 
     <!-- Contact -->
     <section id="contact" class="container">
-    <p class="section__text__p1">Get in Touch</p>
+    <p class="section__text__p1"><span class="accent">//</span> Get in Touch</p>
     <h2 class="title underlined">Contact Me</h2>
 
     <div class="contact-grid">
       <div class="details-card">
-        <h3>Contact Links</h3>
+        <h3><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-8 12-8 12 0M16 5a3 3 0 010 6M18 14c2 1 3 3 3 6"/></svg><span>Contact Links</span></h3>
         <ul>
           <li><a href="mailto:1octom16@gmail.com">Email Octavia</a></li>
           <li><a href="https://www.linkedin.com/in/octaviamaake16/" target="_blank" rel="noopener noreferrer">LinkedIn profile</a></li>
@@ -362,6 +374,7 @@
 
   </section>
 
+  <a class="to-top" href="#profile" aria-label="Back to top">♡ ↑</a>
   <footer>
     <nav>
       <ul class="nav-links">
